@@ -1,0 +1,10 @@
+server:
+  host: "localhost"
+  port: 50051
+
+storage:
+  path: "./uploads"
+
+limits:
+  upload_download: 10
+  list_files: 100
